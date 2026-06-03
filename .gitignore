@@ -1,0 +1,5 @@
+lex.yy.c
+calc.tab.c
+calc.tab.h
+y.tab.c
+y.tab.h
